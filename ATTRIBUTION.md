@@ -10,6 +10,3 @@ Source: https://github.com/amazon-science/omnimatch; pinned revision `515f8ceda5
 
 Oto Mraz, *Data Products Matching Dataset*, version 0.1 (2025), Zenodo, https://doi.org/10.5281/zenodo.15705578. The dataset record specifies CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. The original downloaded ZIP is retained unmodified in the full experimental archive; the source-only package obtains it from Zenodo during setup. Dataset MD5: `daca6f90a26c346d945f4bdede97bfb2`.
 
-## Reproduction material
-
-Group 7, CSI 5137, University of Ottawa, Fall 2026. This package includes the group's experiment scripts, configurations, notebooks and final experimental plots and summaries. It does not confer an unrestricted license on upstream-derived material. The group should agree on publication and any additional licensing terms before public release. The final experimental archive is the original verified output bundle; the source-only publication package reorganizes static summaries and figures into `published_results/` and replaces the README and ignore rules without changing the executable experiment code.
