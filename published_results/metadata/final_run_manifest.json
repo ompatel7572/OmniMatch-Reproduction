@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "core_runs": 18,
+  "transfer_runs": 2,
+  "ablation_runs": 10,
+  "released_mlp_runs": 2,
+  "total_model_runs": 32,
+  "upstream_commit": "515f8ceda59856bc516d7a053c6f32d609111f96",
+  "dataset_md5": "daca6f90a26c346d945f4bdede97bfb2",
+  "generated_utc": "2026-12-06T23:13:22.215558+00:00",
+  "scope": "Precomputed features; CPU; AP primary; extensions seed 42."
+}

@@ -1,0 +1,1 @@
+After setup, run `.work/omnimatch_env/bin/python tests/test_smoke.py`. The test checks synthetic perfect-score metrics, configuration generation, and generated adapter syntax. It does not download data or run model training. A complete independent run remains necessary.

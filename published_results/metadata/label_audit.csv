@@ -1,0 +1,9 @@
+benchmark,split,file,object_type,top_level_length
+city_government,train_pairs,join_pairs.pickle,list,14436
+city_government,train_pairs,non_join_pairs.pickle,list,1104743
+city_government,test_pairs,join_pairs.pickle,list,1579
+city_government,test_pairs,non_join_pairs.pickle,list,172419
+culture_recreation,train_pairs,join_pairs.pickle,list,15137
+culture_recreation,train_pairs,non_join_pairs.pickle,list,1092342
+culture_recreation,test_pairs,join_pairs.pickle,list,1510
+culture_recreation,test_pairs,non_join_pairs.pickle,list,157691

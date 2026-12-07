@@ -1,0 +1,24 @@
+PRELIMINARY DEVELOPMENT OUTPUT — NOT FINAL RERUN EVIDENCE
+
+/tmp/ipykernel_645/4039088100.py:14: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  return np.asarray(pickle.load(f)).ravel()
+/tmp/ipykernel_645/4039088100.py:14: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  return np.asarray(pickle.load(f)).ravel()
+
+                                      runs  AP_mean  AP_std  F1_mean  F1_std  \
+benchmark          model                                                       
+city_government    OmniMatch             3   0.9146  0.0119   0.8929  0.0087   
+                   Paper-aligned MLP     3   0.6918  0.0172   0.7462  0.0342   
+                   Random Forest         3   0.7923  0.0280   0.8300  0.0032   
+culture_recreation OmniMatch             3   0.9224  0.0011   0.8925  0.0055   
+                   Paper-aligned MLP     3   0.7657  0.0214   0.7461  0.0379   
+                   Random Forest         3   0.8373  0.0177   0.8567  0.0072   
+
+                                      AP_min  AP_max  
+benchmark          model                              
+city_government    OmniMatch          0.9019  0.9255  
+                   Paper-aligned MLP  0.6776  0.7110  
+                   Random Forest      0.7627  0.8185  
+culture_recreation OmniMatch          0.9212  0.9231  
+                   Paper-aligned MLP  0.7453  0.7879  
+                   Random Forest      0.8212  0.8562  

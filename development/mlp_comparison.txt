@@ -1,0 +1,11 @@
+PRELIMINARY DEVELOPMENT OUTPUT — NOT FINAL RERUN EVIDENCE
+
+            benchmark  best_f1  average_precision                   model
+0  culture_recreation   0.7550             0.6180           Published MLP
+1     city_government   0.8130             0.7880           Published MLP
+2  culture_recreation   0.7353             0.7639       Paper-aligned MLP
+3     city_government   0.7082             0.6869       Paper-aligned MLP
+4  culture_recreation   0.0249             0.0102  Released MLP (adapted)
+5     city_government   0.0217             0.0086  Released MLP (adapted)
+<Figure size 900x500 with 1 Axes>
+<Figure size 900x500 with 1 Axes>

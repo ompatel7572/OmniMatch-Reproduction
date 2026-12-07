@@ -1,0 +1,7 @@
+benchmark,best_f1,average_precision,model
+culture_recreation,0.755,0.618,Published MLP
+city_government,0.813,0.788,Published MLP
+culture_recreation,0.7353273137697517,0.763866638884968,Paper-aligned MLP
+city_government,0.7081513828238719,0.6868605956651552,Paper-aligned MLP
+culture_recreation,0.02492391017806217,0.010230300595649718,Released MLP (adapted)
+city_government,0.021655654339779295,0.008566459000004887,Released MLP (adapted)

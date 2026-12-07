@@ -1,0 +1,43 @@
+{
+  "benchmarks": [
+    "culture_recreation",
+    "city_government"
+  ],
+  "core_seeds": [
+    42,
+    43,
+    44
+  ],
+  "extension_seed": 42,
+  "core_models": [
+    "rgcn_margin",
+    "random_forest",
+    "paper_aligned_mlp"
+  ],
+  "rgcn": {
+    "layers": 2,
+    "dimension": 256,
+    "k": 3,
+    "epochs": 30,
+    "lr": 0.001,
+    "margin": 0.5,
+    "norm": 2,
+    "sample": "samples_2_20.txt"
+  },
+  "rf": {
+    "trees": 100
+  },
+  "paper_aligned_mlp": {
+    "input": 5,
+    "hidden": 32,
+    "epochs": 30,
+    "lr": 0.001,
+    "weighted_bce": true
+  },
+  "runs": {
+    "core": 18,
+    "transfer": 2,
+    "ablation": 10,
+    "adapted_released_mlp": 2
+  }
+}

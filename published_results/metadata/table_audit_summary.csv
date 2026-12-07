@@ -1,0 +1,5 @@
+benchmark,split,tables,total_rows,total_columns,largest_table,missing_values
+city_government,test_tables,110,445657,703,20927,53137
+city_government,train_tables,440,354003,1938,4428,59555
+culture_recreation,test_tables,120,41194,687,1547,2696
+culture_recreation,train_tables,480,84429,1970,774,3193

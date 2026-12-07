@@ -1,0 +1,3 @@
+test_pairs,positive_pairs,average_precision,trapezoidal_pr_auc,best_f1,precision_at_best_f1,recall_at_best_f1,experiment,train_benchmark,test_benchmark,model,seed,seconds,hardware,precomputed_features
+173998,1579,0.8874629795899378,0.8874263877780743,0.8795423956931359,0.9382627422828428,0.8277390753641545,E06_transfer_culture_recreation_to_city_government_seed42,culture_recreation,city_government,OmniMatch,42,54.321315999000035,CPU,True
+159201,1510,0.926124653821842,0.9261052117325115,0.8774594408008284,0.916366258111031,0.8417218543046358,E06_transfer_city_government_to_culture_recreation_seed42,city_government,culture_recreation,OmniMatch,42,53.64284805400007,CPU,True

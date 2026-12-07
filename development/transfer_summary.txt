@@ -1,0 +1,20 @@
+PRELIMINARY DEVELOPMENT OUTPUT — NOT FINAL RERUN EVIDENCE
+
+      train_benchmark      test_benchmark  seed  within_AP  average_precision  \
+0  culture_recreation     city_government    42     0.9019             0.8875   
+1     city_government  culture_recreation    42     0.9229             0.9261   
+
+   AP_change_pp  within_F1  best_f1  F1_change_pp  
+0       -1.4460     0.8829   0.8795       -0.3365  
+1        0.3201     0.8898   0.8775       -1.2362  
+      train_benchmark      test_benchmark  runs  within_AP_mean  \
+0     city_government  culture_recreation     1          0.9229   
+1  culture_recreation     city_government     1          0.9019   
+
+   transfer_AP_mean  transfer_AP_std  AP_change_pp  within_F1_mean  \
+0            0.9261              NaN        0.3201          0.8898   
+1            0.8875              NaN       -1.4460          0.8829   
+
+   transfer_F1_mean  transfer_F1_std  F1_change_pp  
+0            0.8775              NaN       -1.2362  
+1            0.8795              NaN       -0.3365  

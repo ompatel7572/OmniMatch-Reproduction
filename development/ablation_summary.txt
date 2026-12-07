@@ -1,0 +1,25 @@
+PRELIMINARY DEVELOPMENT OUTPUT — NOT FINAL RERUN EVIDENCE
+
+            benchmark removed_relation  full_AP  average_precision  \
+0  culture_recreation      rare_tokens   0.9229             0.9072   
+1  culture_recreation        embedding   0.9229             0.9449   
+2  culture_recreation     distribution   0.9229             0.9092   
+3  culture_recreation          jaccard   0.9229             0.9124   
+4  culture_recreation      containment   0.9229             0.9202   
+5     city_government      rare_tokens   0.9019             0.9219   
+6     city_government        embedding   0.9019             0.9227   
+7     city_government     distribution   0.9019             0.9246   
+8     city_government          jaccard   0.9019             0.9116   
+9     city_government      containment   0.9019             0.8899   
+
+   AP_drop_pp  full_F1  best_f1  F1_drop_pp  relative_F1_drop_pct  
+0      1.5749   0.8898   0.8890      0.0777                0.0873  
+1     -2.2016   0.8898   0.9068     -1.7006               -1.9112  
+2      1.3726   0.8898   0.8908     -0.1011               -0.1136  
+3      1.0494   0.8898   0.8864      0.3410                0.3833  
+4      0.2721   0.8898   0.8935     -0.3708               -0.4167  
+5     -1.9954   0.8829   0.9056     -2.2665               -2.5671  
+6     -2.0825   0.8829   0.9033     -2.0362               -2.3062  
+7     -2.2682   0.8829   0.8946     -1.1670               -1.3218  
+8     -0.9719   0.8829   0.8926     -0.9649               -1.0929  
+9      1.2065   0.8829   0.8557      2.7220                3.0829  
