@@ -189,5 +189,3 @@ This independent reproduction credits the original OmniMatch authors and dataset
 **Original research:** Koutras et al. (2025). *OmniMatch: Joinability Discovery in Data Products*. Proceedings of the VLDB Endowment, 18(11), 4588–4601. [DOI: 10.14778/3749646.3749715](https://doi.org/10.14778/3749646.3749715).
 
 Please cite the original paper and dataset, and identify this independent reproduction when using its experimental results. [Citation metadata](CITATION.cff).
-
-Generative AI assisted paper understanding, experimental planning, debugging, code adapters, notebook restructuring, interpretation and report drafting. The reported measurements originate from actual archived model executions, not language-model estimates. This is a Group 7 course reproduction project; it is not affiliated with or endorsed by the original authors.
