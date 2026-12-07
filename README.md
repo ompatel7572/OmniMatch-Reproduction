@@ -2,8 +2,6 @@
 
 **An empirical investigation of graph-based joinability discovery in data products**
 
-CSI 5137 · Advanced Topics in Data Management · University of Ottawa · Group 7 · Fall 2026
-
 [Original paper (PVLDB 2025)](https://doi.org/10.14778/3749646.3749715) · [Upstream implementation](https://github.com/amazon-science/omnimatch) · [Official dataset](https://doi.org/10.5281/zenodo.15705578) · [Experiments](#experimental-workflow) · [Results](#results) · [Reproducibility](#reproduce-the-experiments)
 
 ## Overview
