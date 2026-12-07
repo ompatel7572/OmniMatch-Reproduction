@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the original OmniMatch paper and dataset when using this reproduction."
+title: "OmniMatch reproduction — Group 7"
+authors:
+  - name: "Group 7, University of Ottawa"
+references:
+  - type: article
+    title: "OmniMatch: Joinability Discovery in Data Products"
+    authors:
+      - family-names: Koutras
+        given-names: Christos
+      - family-names: Zhang
+        given-names: Jiani
+      - family-names: Qin
+        given-names: Xiao
+      - family-names: Lei
+        given-names: Chuan
+      - family-names: Ioannidis
+        given-names: Vasileios
+      - family-names: Faloutsos
+        given-names: Christos
+      - family-names: Karypis
+        given-names: George
+      - family-names: Katsifodimos
+        given-names: Asterios
+    year: 2025
+    journal: "Proceedings of the VLDB Endowment"
+    volume: 18
+    issue: 11
+    start: 4588
+    end: 4601
+    doi: 10.14778/3749646.3749715

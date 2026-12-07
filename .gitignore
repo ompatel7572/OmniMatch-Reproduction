@@ -1,0 +1,10 @@
+# Generated locally by the reproducibility pipeline
+.work/
+artifacts/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.part
+*.zip
+.env
+.venv/
