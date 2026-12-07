@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the original OmniMatch paper and dataset when using this reproduction."
 title: "OmniMatch reproduction — Group 7"
 authors:
-  - name: "Group 7, University of Ottawa"
+  - name: "Group 7"
 references:
   - type: article
     title: "OmniMatch: Joinability Discovery in Data Products"
