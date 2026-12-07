@@ -138,15 +138,12 @@ subprocess.run([sys.executable, str(root / 'run_all.py')],
                cwd=root, check=True)
 ```
 
-4. Download `OmniMatch_Group7_FINAL_RESULTS.zip` from the directory containing the extracted project (in this example, `/content/omnimatch_source/`).
+4. Download `OmniMatch_FINAL_RESULTS.zip` from the directory containing the extracted project (in this example, `/content/omnimatch_source/`).
 
 ```python
-files.download(str(root.parent / 'OmniMatch_Group7_FINAL_RESULTS.zip'))
+files.download(str(root.parent / 'OmniMatch_FINAL_RESULTS.zip'))
 ```
 
-The original experiment notebooks are also executable individually in numerical order when the project directory is available. For the notebooks' built-in upload helper, use the source-only release ZIP with the original `OmniMatch_Group7_Reproduction/` top-level directory. A GitHub-generated source ZIP can instead be extracted using the cell above, and the notebook's `ROOT` adjusted to the extracted project folder. Retain the runtime or export a checkpoint if moving between Colab runtimes. The full runner is recommended to avoid repeatedly reinstalling dependencies.
-
-**Use the source-only archive for a fresh run.** The complete final results archive is an evidence bundle and contains completed-run markers; it is intended for inspection, not an independent clean rerun.
 
 ### Linux (x86-64)
 
